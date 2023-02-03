@@ -1,1 +1,2 @@
-Welcome to the lomap_es6c wiki!
+## Reuniones
+[03/02/2023](./primeraReunion.md)
