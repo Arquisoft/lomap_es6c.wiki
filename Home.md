@@ -1,2 +1,2 @@
 ## Reuniones
-[03/02/2023](./PrimeraReunion.md)
+[03/02/2023](https://github.com/Arquisoft/lomap_es6c/wiki/PrimeraReunion)
