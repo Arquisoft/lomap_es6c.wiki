@@ -7,3 +7,4 @@
 - [10/03/2023](https://github.com/Arquisoft/lomap_es6c/wiki/SextaReunion)
 - [17/03/2023](https://github.com/Arquisoft/lomap_es6c/wiki/SeptimaReunion)
 - [24/03/2023](https://github.com/Arquisoft/lomap_es6c/wiki/OctavaReunion)
+- [31/03/2023](https://github.com/Arquisoft/lomap_es6c/wiki/NovenaReunion)
