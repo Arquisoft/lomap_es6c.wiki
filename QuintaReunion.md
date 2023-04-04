@@ -1,10 +1,10 @@
-# Reunión del 03 03 2023
+# Meeting of 03 03 2023
 
-## Participantes:
+## Participants:
 - Alejandro
 - José
-- Saúl
+- Saul
 - Teresa
 
-## Decisiones tomadas:
-- Al hacer una retrospectiva de lo hecho durante la semana pasada decidimos seguir con lo mismo, avanzando con lo que asignamos a cada uno
+## Decisions made:
+- When doing a retrospective of what was done during the past week we decided to continue with the same thing, moving forward with what we assigned to each one
