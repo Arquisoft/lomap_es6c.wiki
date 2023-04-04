@@ -1,18 +1,18 @@
-# Reunión del 03 02 2023
+# Meeting from 03 02 2023
 
-## Participantes:
+## Members:
 - Alejandro
 - José
 - Saúl
 - Teresa
 
-## Decisiones tomadas:
-- Lenguaje de programación: Java
-- Framework a utilizar: Spring
+## Decisions taken:
+- Programming Language: Java
+- Framework we will use: Spring
 - Frontend: React
 
 
-## Cosas para hacer:
-- Informarnos sobre la metodología SOLID
-- Elección de persistencia
-- Familiarizarnos con React
+## What to do:
+- Inform us about the methodology SOLID
+- Choice of persistence
+- Get acquainted with React
