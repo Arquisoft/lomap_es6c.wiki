@@ -1,11 +1,11 @@
-# Reunión del 31 03 2023
+# Meeting of 31 03 2023
 
-## Participantes:
+## Participants:
 - Alejandro
 - José
-- Saúl
+- Saul
 - Teresa
 
-## Comentarios:
-- Conseguimos solucionar el problema de agregar amigos en inrupt
-- Dividimos lo que haremos hasta la próxima clase
+## Comments:
+- We managed to fix the problem of adding friends in inrupt
+- We divide what we will do until the next class
