@@ -1,11 +1,11 @@
-# Reunión del 24 02 2023
+# Meeting on 24 02 2023
 
-## Participantes:
+## Participants:
 - Alejandro
 - José
-- Saúl
+- Saul
 - Teresa
 
-## Decisiones tomadas:
-- Dividimos la implementación
-- Comentamos los cambios que hay que realizar en la documentación
+## Decisions made:
+- We split the implementation
+- We comment on the changes that must be made in the documentation
