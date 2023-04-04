@@ -1,17 +1,17 @@
-# Reunión del 10 02 2023
+# Meeting from 10 02 2023
 
-## Participantes:
+## Members:
 - Alejandro
 - José
 - Saúl
 - Teresa
 
-## Decisiones tomadas:
-- Decidimos cambiar el lenguaje y framework de desarrollo del backend de Java a NodeJS.
+## Decisions taken:
+- We decided to change the backend development language and framework from Java to NodeJS.
 
 
-## Cosas para hacer:
-- Los 3 primeros puntos de la documentación
-- Entre Alejandro y Saúl se encargarán del primer punto
-- Teresa hará el segundo punto
-- José hará el tercer punto
+## What to do:
+- The first 3 points of the documentation
+- Between Alejandro and Saúl they will be in charge of the first point
+- Teresa will write the second point
+- José will write the third point
