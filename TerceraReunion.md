@@ -1,11 +1,11 @@
-# Reunión del 17 02 2023
+# Meeting of 17 02 2023
 
-## Participantes:
+## Participants:
 - Alejandro
 - José
-- Saúl
+- Saul
 - Teresa
 
-## Decisiones tomadas:
-- Decidimos puntos de la documentación que va a realizar cada uno
-- Creamos los issues correspondientes a lo asignado
+## Decisions made:
+- We decide points of the documentation that each one will carry out
+- We create the issues corresponding to what is assigned
