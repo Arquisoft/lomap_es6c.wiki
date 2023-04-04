@@ -1,16 +1,16 @@
-# Reunión del 24 03 2023
+# Meeting of 24 03 2023
 
-## Participantes:
+## Participants:
 - Alejandro
 - José
-- Saúl
+- Saul
 - Teresa
 
-## Comentarios:
-- Repasamos lo realizado durante la semana ya que conseguimos integrar inrupt tras todos los problemas que tuvimos
-- Dividimos las tareas:
-    - Agregar amigos
-    - Guardar marcadores en el pod
-    - Ajustar el tamaño de WelcomePage
-    - Borrar path /start/map
-    - Arreglar pagina ProfileView
+## Comments:
+- We reviewed what we did during the week since we managed to integrate inrupt after all the problems we had
+- We divide the tasks:
+    - Add friends
+    - Save bookmarks in the pod
+    - Adjust the size of WelcomePage
+    - Clear path /start/map
+    - Fix ProfileView page
