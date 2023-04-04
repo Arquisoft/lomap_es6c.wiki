@@ -1,13 +1,13 @@
-# Reunión del 17 03 2023
+# Meeting of 17 03 2023
 
-## Participantes:
+## Participants:
 - Alejandro
 - José
-- Saúl
+- Saul
 - Teresa
 
-## Comentarios:
-- Tras la revisión del prototipo nos dimos cuenta que vamos atrasados con los pods, por lo tanto debemos centrarnos en ello con cierta urgencia
-- Cambiaremos la forma de añadir comentarios a los marcadores de los mapas
-- Añadir tipos de marcador
-- Entre los 4 haremos juntos lo mencionado
+## Comments:
+- After reviewing the prototype we realized that we are behind with the pods, therefore we must focus on it with some urgency
+- We will change the way to add comments to map markers
+- Add marker types
+- Between the 4 of us we will do the aforementioned together
