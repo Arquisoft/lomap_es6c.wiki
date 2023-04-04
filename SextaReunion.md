@@ -1,12 +1,12 @@
-# Reunión del 10 03 2023
+# Meeting of 10 03 2023
 
-## Participantes:
+## Participants:
 - Alejandro
 - José
-- Saúl
+- Saul
 - Teresa
 
-## Comentarios:
-- Repasamos lo hecho durante la semana
-- Hicimos algún merge que quedaba para juntar el trabajo realizado
-- Dividimos tareas a realizar
+## Comments:
+- We review what we did during the week
+- We did some merge that was left to join the work done
+- We divide tasks to be carried out
